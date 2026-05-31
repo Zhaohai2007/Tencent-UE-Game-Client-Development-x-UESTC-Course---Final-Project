@@ -1,0 +1,17 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+APK/
+*.apk
+*.ipa
+*.exe
+*.log
+Thumbs.db
+.DS_Store
